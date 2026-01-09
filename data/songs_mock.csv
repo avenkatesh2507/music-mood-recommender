@@ -1,0 +1,11 @@
+id,name,valence,energy,danceability,tempo,acousticness,duration_ms
+1,Midnight City,0.72,0.80,0.61,105,0.10,260000
+2,Space Song,0.20,0.32,0.40,88,0.82,310000
+3,After Dark,0.45,0.55,0.72,120,0.18,250000
+4,505,0.35,0.48,0.50,140,0.65,270000
+5,Blinding Lights,0.92,0.88,0.82,171,0.05,200000
+6,Apocalypse,0.25,0.38,0.46,94,0.78,295000
+7,Do I Wanna Know,0.30,0.50,0.56,85,0.60,272000
+8,The Night We Met,0.15,0.25,0.35,80,0.90,285000
+9,Stargazing,0.85,0.90,0.78,150,0.12,230000
+10,Sunflower,0.88,0.75,0.80,90,0.22,158000
